@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajit Yadav | .NET Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; scroll-behavior: smooth; font-family: 'Inter', sans-serif; }
+        .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); }
+        .blue-gradient { background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%); }
+        .card-hover:hover { transform: translateY(-10px); transition: all 0.3s ease; border-color: #3b82f6; }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 glass py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <span class="text-2xl font-bold tracking-tighter text-blue-500">AJIT.DEV</span>
+            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-medium">
+                <a href="#home" class="hover:text-blue-400 transition">Home</a>
+                <a href="#about" class="hover:text-blue-400 transition">About</a>
+                <a href="#experience" class="hover:text-blue-400 transition">Experience</a>
+                <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
+                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 px-6">
+        <div class="container mx-auto text-center">
+            <div class="mb-8">
+                <img src="ajit.jpg" alt="Ajit Yadav" class="w-32 h-32 md:w-44 md:h-44 rounded-full mx-auto border-4 border-blue-600 object-cover shadow-2xl shadow-blue-500/20">
+            </div>
+            
+            <h2 class="text-blue-500 font-semibold tracking-widest uppercase mb-4">Software Developer</h2>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight">Ajit Yadav</h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-lg mb-10 leading-relaxed">
+                Specializing in building scalable enterprise solutions with <span class="text-white font-medium">.NET Core, CQRS, and SQL Server</span>. 
+                1.6 years of experience delivering high-performance APIs and automated systems.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="mailto:aj1221yadav@gmail.com?subject=Project%20Inquiry&body=Hi%20Ajit%2C%0A%0AI%27m%20reaching%20out%20regarding%20a%20project.%20Please%20share%20a%20good%20time%20to%20connect.%0A%0AThanks%2C" class="blue-gradient px-8 py-3 rounded-full font-bold hover:opacity-90 transition flex items-center">
+                    <i class="fa-solid fa-paper-plane mr-2"></i> Get In Touch
+                </a>
+                <a href="#projects" class="border border-gray-600 px-8 py-3 rounded-full font-bold hover:bg-gray-800 transition">
+                    View Portfolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-slate-900/50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h3 class="text-3xl font-bold mb-6 flex items-center"><span class="w-12 h-1 blue-gradient mr-4"></span>About Me</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                        I am a dedicated Backend Developer focused on creating robust architectures. My core expertise lies in the **.NET Ecosystem**, where I implement patterns like **CQRS, Repository, and Unit of Work** to build systems that are easy to scale and maintain.
+                    </p>
+                    <p class="text-gray-400 mb-8">
+                        From managing complex data for **Maha Metro** to automating high-stakes bidding systems at **Snewell Group**, I enjoy solving problems that have a real-world impact.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="glass p-4 rounded-xl">
+                            <span class="block text-2xl font-bold text-blue-500">1.6+</span>
+                            <span class="text-gray-500 text-sm uppercase">Years Experience</span>
+                        </div>
+                        <div class="glass p-4 rounded-xl">
+                            <span class="block text-2xl font-bold text-blue-500">10+</span>
+                            <span class="text-gray-500 text-sm uppercase">Projects Handled</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 text-center">
+                            <i class="fa-solid fa-code text-blue-500 text-3xl mb-3"></i>
+                            <h5 class="font-bold">Backend</h5>
+                            <p class="text-xs text-gray-500">.NET Core, Web API</p>
+                        </div>
+                        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 text-center">
+                            <i class="fa-solid fa-database text-blue-500 text-3xl mb-3"></i>
+                            <h5 class="font-bold">Database</h5>
+                            <p class="text-xs text-gray-500">SQL Server, Oracle</p>
+                        </div>
+                        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 text-center">
+                            <i class="fa-solid fa-layer-group text-blue-500 text-3xl mb-3"></i>
+                            <h5 class="font-bold">Architecture</h5>
+                            <p class="text-xs text-gray-500">CQRS, Repository</p>
+                        </div>
+                        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 text-center">
+                            <i class="fa-solid fa-shield-halved text-blue-500 text-3xl mb-3"></i>
+                            <h5 class="font-bold">Security</h5>
+                            <p class="text-xs text-gray-500">JWT, Auth Filters</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-3xl font-bold mb-4 tracking-tight">System Demo</h3>
+            <p class="text-gray-500 mb-12 uppercase tracking-widest text-sm font-semibold">Video Walkthrough</p>
+            <div class="max-w-4xl mx-auto glass rounded-3xl overflow-hidden shadow-2xl p-2 border-blue-500/30 border">
+                <div class="aspect-video bg-black rounded-2xl overflow-hidden">
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Demo Video" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 bg-slate-900/50">
+        <div class="container mx-auto px-6">
+            <h3 class="text-3xl font-bold mb-16 text-center">Professional Journey</h3>
+            <div class="max-w-4xl mx-auto space-y-12">
+                <div class="relative pl-8 border-l-2 border-blue-600 pb-4">
+                    <div class="absolute w-4 h-4 bg-blue-600 rounded-full -left-[9px] top-1 shadow-[0_0_10px_#3b82f6]"></div>
+                    <span class="text-sm font-bold text-blue-400 uppercase">Jan 2025 – Present</span>
+                    <h4 class="text-2xl font-bold mt-1">Software Developer</h4>
+                    <p class="text-gray-300 font-medium">Snewell Group Private Limited</p>
+                    <p class="text-gray-500 mt-3 italic">Leading the implementation of CQRS and Bid Automation workflows.</p>
+                </div>
+                <div class="relative pl-8 border-l-2 border-slate-700 pb-4">
+                    <div class="absolute w-4 h-4 bg-slate-700 rounded-full -left-[9px] top-1"></div>
+                    <span class="text-sm font-bold text-gray-500 uppercase">June 2024 – Dec 2024</span>
+                    <h4 class="text-2xl font-bold mt-1 text-gray-300">Associate Software Developer</h4>
+                    <p class="text-gray-400 font-medium">Zest India IT Services</p>
+                    <p class="text-gray-500 mt-3 italic">Optimized backend logic using ASP.NET Core and Entity Framework.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20">
+        <div class="container mx-auto px-6">
+            <h3 class="text-3xl font-bold mb-12 text-center">Featured Projects</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass p-8 rounded-2xl card-hover border-transparent border-2">
+                    <div class="w-12 h-12 blue-gradient rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-blue-500/20">
+                        <i class="fa-solid fa-train-subway text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Maha Metro Project</h4>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">Integrated real-time train status and ticketing APIs with SCADA systems using Oracle and .NET Core.</p>
+                    <div class="flex gap-2 text-[10px] font-bold uppercase tracking-widest">
+                        <span class="text-blue-400">#Oracle</span>
+                        <span class="text-blue-400">#Redis</span>
+                        <span class="text-blue-400">#WebAPI</span>
+                    </div>
+                </div>
+
+                <div class="glass p-8 rounded-2xl card-hover border-transparent border-2">
+                    <div class="w-12 h-12 blue-gradient rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-blue-500/20">
+                        <i class="fa-solid fa-bolt text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Bid Automation</h4>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">System to automate vendor quotations and bidding, resulting in 70% faster processing cycles.</p>
+                    <div class="flex gap-2 text-[10px] font-bold uppercase tracking-widest">
+                        <span class="text-blue-400">#CQRS</span>
+                        <span class="text-blue-400">#JWT</span>
+                        <span class="text-blue-400">#SQLServer</span>
+                    </div>
+                </div>
+
+                <div class="glass p-8 rounded-2xl card-hover border-transparent border-2">
+                    <div class="w-12 h-12 blue-gradient rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-blue-500/20">
+                        <i class="fa-solid fa-users text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Leave Management</h4>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">Role: Team Lead. Built an internal tool for employee data management and automated leave approvals.</p>
+                    <div class="flex gap-2 text-[10px] font-bold uppercase tracking-widest">
+                        <span class="text-blue-400">#TeamLead</span>
+                        <span class="text-blue-400">#FullStack</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajit Yadav | .NET Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+        
+        body { 
+            background-color: #020617; 
+            color: #f8fafc; 
+            scroll-behavior: smooth; 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+        }
+
+        .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.08); }
+        
+        /* Floating Animation for Clipart */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        .floating-icon { animation: float 4s ease-in-out infinite; }
+        .floating-delayed { animation: float 4s ease-in-out infinite; animation-delay: 2s; }
+
+        .blue-glow { box-shadow: 0 0 25px rgba(59, 130, 246, 0.4); }
+        .text-gradient { background: linear-gradient(to right, #60a5fa, #2563eb); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 glass py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <span class="text-2xl font-extrabold tracking-tighter text-blue-500">AJIT<span class="text-white">.DEV</span></span>
+            <div class="hidden md:flex space-x-8 text-xs uppercase tracking-widest font-bold">
+                <a href="#home" class="hover:text-blue-400 transition">Home</a>
+                <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
+                <a href="#demo" class="hover:text-blue-400 transition">Demo</a>
+                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-40 pb-20 px-6 relative overflow-hidden">
+        <div class="absolute top-20 right-10 opacity-10 floating-icon">
+            <i class="fa-solid fa-code text-[150px]"></i>
+        </div>
+        <div class="absolute bottom-20 left-10 opacity-10 floating-delayed">
+            <i class="fa-solid fa-database text-[120px]"></i>
+        </div>
+
+        <div class="container mx-auto text-center relative z-10">
+            <div class="mb-10 inline-block relative">
+                <img src="ajit.jpg" alt="Ajit Yadav" class="w-40 h-40 md:w-52 md:h-52 rounded-3xl mx-auto border-4 border-blue-600 object-cover shadow-2xl rotate-3 hover:rotate-0 transition-all duration-500">
+                <div class="absolute -bottom-4 -right-4 bg-blue-600 p-3 rounded-xl floating-icon">
+                    <i class="fa-solid fa-check-double text-white"></i>
+                </div>
+            </div>
+            
+            <h2 class="text-blue-400 font-bold tracking-[0.3em] uppercase mb-4 text-sm">Professional .NET Developer</h2>
+            <h1 class="text-6xl md:text-8xl font-black mb-6 tracking-tight">Ajit Yadav</h1>
+            <p class="text-slate-400 max-w-2xl mx-auto text-lg mb-12">
+                Architecting high-performance <span class="text-white">Backend Systems</span> with CQRS and ASP.NET Core. 1.6 years of turning complex logic into scalable code.
+            </p>
+            
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="mailto:aj1221yadav@gmail.com?subject=Project%20Inquiry&body=Hi%20Ajit%2C%0A%0AI%27m%20interested%20in%20discussing%20a%20project.%20Please%20let%20me%20know%20your%20availability.%0A%0AThanks%2C" class="bg-blue-600 hover:bg-blue-500 text-white px-10 py-4 rounded-2xl font-bold transition-all blue-glow flex items-center">
+                    <i class="fa-solid fa-envelope mr-3"></i> Get In Touch
+                </a>
+                <a href="#demo" class="glass px-10 py-4 rounded-2xl font-bold hover:bg-white/10 transition flex items-center">
+                    <i class="fa-solid fa-play-circle mr-3"></i> Watch Demo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 border-y border-slate-900 bg-slate-950">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap justify-center items-center gap-12 md:gap-20 opacity-50 grayscale hover:grayscale-0 transition-all duration-700">
+                <div class="text-center group">
+                    <i class="fa-brands fa-microsoft text-5xl mb-2 group-hover:text-[#00a4ef]"></i>
+                    <p class="text-[10px] font-bold">.NET CORE</p>
+                </div>
+                <div class="text-center group">
+                    <i class="fa-solid fa-server text-5xl mb-2 group-hover:text-blue-500"></i>
+                    <p class="text-[10px] font-bold">SQL SERVER</p>
+                </div>
+                <div class="text-center group">
+                    <i class="fa-solid fa-gears text-5xl mb-2 group-hover:text-green-500"></i>
+                    <p class="text-[10px] font-bold">CQRS</p>
+                </div>
+                <div class="text-center group">
+                    <i class="fa-solid fa-cloud-arrow-up text-5xl mb-2 group-hover:text-cyan-400"></i>
+                    <p class="text-[10px] font-bold">WEB API</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="demo" class="py-24 px-6 bg-slate-900/30">
+        <div class="container mx-auto text-center">
+            <h3 class="text-4xl font-black mb-4">Project Showcase</h3>
+            <p class="text-slate-500 mb-16 uppercase tracking-[0.2em] text-xs font-bold">Interactive System Walkthrough</p>
+            
+            <div class="max-w-5xl mx-auto relative">
+                <div class="absolute -top-10 -left-10 text-blue-500/20 floating-icon hidden lg:block">
+                    <i class="fa-solid fa-bracket-curly text-[100px]"></i>
+                </div>
+                
+                <div class="glass p-3 rounded-[2.5rem] shadow-2xl border border-blue-500/20">
+                    <div class="bg-slate-950 rounded-[2rem] overflow-hidden border border-slate-800">
+                        <div class="bg-slate-900 p-4 border-b border-slate-800 flex items-center space-x-2">
+                            <div class="flex space-x-1.5">
+                                <div class="w-3 h-3 bg-red-500/50 rounded-full"></div>
+                                <div class="w-3 h-3 bg-yellow-500/50 rounded-full"></div>
+                                <div class="w-3 h-3 bg-green-500/50 rounded-full"></div>
+                            </div>
+                            <div class="bg-slate-800 flex-grow mx-4 py-1 rounded-md text-[10px] text-slate-500">
+                                localhost:5001/api/dashboard
+                            </div>
+                        </div>
+                        <div class="aspect-video">
+                            <iframe class="w-full h-full" 
+                                    src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                                    title="Demo Video" frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6">
+        <div class="container mx-auto">
+            <h3 class="text-4xl font-black mb-16 text-center">Featured Solutions</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <div class="glass p-10 rounded-[2rem] border-transparent hover:border-blue-500/50 transition-all group relative overflow-hidden">
+                    <div class="absolute -top-4 -right-4 text-blue-500/5 group-hover:text-blue-500/10 transition-colors">
+                        <i class="fa-solid fa-train-subway text-9xl"></i>
+                    </div>
+                    <div class="w-14 h-14 bg-blue-600/10 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-train-subway text-blue-500 text-2xl"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Maha Metro</h4>
+                    <p class="text-slate-400 leading-relaxed mb-6">Real-time scheduling engine and passenger flow analytics for urban transit systems.</p>
+                    <span class="text-xs font-bold text-blue-400 tracking-widest uppercase">Oracle • .NET Core</span>
+                </div>
+
+                <div class="glass p-10 rounded-[2rem] border-transparent hover:border-blue-500/50 transition-all group relative overflow-hidden">
+                    <div class="absolute -top-4 -right-4 text-blue-500/5 group-hover:text-blue-500/10 transition-colors">
+                        <i class="fa-solid fa-bolt-lightning text-9xl"></i>
+                    </div>
+                    <div class="w-14 h-14 bg-blue-600/10 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-bolt-lightning text-blue-500 text-2xl"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Bid Automation</h4>
+                    <p class="text-slate-400 leading-relaxed mb-6">High-speed quotation and bidding platform processing thousands of vendor entries.</p>
+                    <span class="text-xs font-bold text-blue-400 tracking-widest uppercase">CQRS • JWT Auth</span>
+                </div>
+
+                <div class="glass p-10 rounded-[2rem] border-transparent hover:border-blue-500/50 transition-all group relative overflow-hidden">
+                    <div class="absolute -top-4 -right-4 text-blue-500/5 group-hover:text-blue-500/10 transition-colors">
+                        <i class="fa-solid fa-users-gear text-9xl"></i>
+                    </div>
+                    <div class="w-14 h-14 bg-blue-600/10 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-users-gear text-blue-500 text-2xl"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Leave System</h4>
+                    <p class="text-slate-400 leading-relaxed mb-6">Enterprise resource management system with automated multi-level approval workflows.</p>
+                    <span class="text-xs font-bold text-blue-400 tracking-widest uppercase">Team Lead • API</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-20 border-t border-slate-900 text-center">
+        <h2 class="text-3xl font-black mb-10 tracking-tight">Let's build the future together.</h2>
+        <div class="flex justify-center space-x-10 mb-12">
+            <a href="mailto:aj1221yadav@gmail.com?subject=Project%20Inquiry&body=Hi%20Ajit%2C%0A%0AI%27d%20like%20to%20connect%20about%20a%20project.%0A%0AThanks%2C" class="text-2xl hover:text-blue-500 transition-all hover:-translate-y-2"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+918830774223" class="text-2xl hover:text-blue-500 transition-all hover:-translate-y-2"><i class="fa-solid fa-phone"></i></a>
+            <a href="http://www.linkedin.com/in/ajit-yadav-43003624a" class="text-2xl hover:text-blue-500 transition-all hover:-translate-y-2"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/Ajityadav0007" class="text-2xl hover:text-blue-500 transition-all hover:-translate-y-2"><i class="fa-brands fa-github"></i></a>
+        </div>
+        <p class="text-[10px] text-slate-600 font-bold uppercase tracking-[0.5em]">Ajit Yadav &copy; 2025 • Designed for Performance</p>
+    </footer>
+
+</body>
+</html>
+    </section>
+
+    <footer id="contact" class="py-20 border-t border-slate-800 bg-slate-950">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-4">Let's Connect</h2>
+            <p class="text-gray-500 mb-10">Available for innovative projects and professional collaborations.</p>
+            
+            <div class="flex justify-center space-x-8 mb-16">
+                <a href="mailto:aj1221yadav@gmail.com?subject=Project%20Inquiry&body=Hi%20Ajit%2C%0A%0AI%27m%20reaching%20out%20about%20a%20potential%20collaboration.%0A%0AThanks%2C" class="text-3xl hover:text-blue-500 transition hover:scale-110"><i class="fa-solid fa-envelope"></i></a>
+                <a href="tel:+918830774223" class="text-3xl hover:text-blue-500 transition hover:scale-110"><i class="fa-solid fa-phone"></i></a>
+                <a href="http://www.linkedin.com/in/ajit-yadav-43003624a" target="_blank" class="text-3xl hover:text-blue-500 transition hover:scale-110"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/Ajityadav0007" target="_blank" class="text-3xl hover:text-blue-500 transition hover:scale-110"><i class="fa-brands fa-github"></i></a>
+            </div>
+            
+            <p class="text-gray-600 text-xs tracking-widest uppercase">Designed by Ajit Yadav &copy; 2025</p>
+        </div>
+    </footer>
+
+</body>
+</html>
