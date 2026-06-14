@@ -7,23 +7,31 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
-        body { background-color: #0f172a; color: #f8fafc; scroll-behavior: smooth; font-family: 'Inter', sans-serif; }
-        .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); }
-        .blue-gradient { background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%); }
-        .card-hover:hover { transform: translateY(-10px); transition: all 0.3s ease; border-color: #3b82f6; }
+        :root { --bg:#0f172a; --text:#f8fafc; --muted:#94a3b8; --accent:#2563eb; }
+        .light { --bg:#f8fafc; --text:#0b1220; --muted:#475569; --accent:#2563eb; }
+        body { background-color: var(--bg); color: var(--text); scroll-behavior: smooth; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial; }
+        .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.06); }
+        .blue-gradient { background: linear-gradient(90deg, #3b82f6 0%, var(--accent) 100%); }
+        .card-hover:hover { transform: translateY(-10px); transition: all 0.3s ease; border-color: var(--accent); }
+        .theme-toggle { display: inline-flex; align-items: center; justify-content: center; width:38px; height:38px; }
     </style>
 </head>
 <body>
 
     <nav class="fixed w-full z-50 glass py-4">
         <div class="container mx-auto px-6 flex justify-between items-center">
-            <span class="text-2xl font-bold tracking-tighter text-blue-500">AJIT.DEV</span>
-            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-medium">
-                <a href="#home" class="hover:text-blue-400 transition">Home</a>
-                <a href="#about" class="hover:text-blue-400 transition">About</a>
-                <a href="#experience" class="hover:text-blue-400 transition">Experience</a>
-                <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
-                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+            <a href="#home" class="text-2xl font-bold tracking-tighter text-white">AJIT<span class="text-blue-400">.DEV</span></a>
+            <div class="hidden md:flex items-center space-x-4">
+                <div class="space-x-6 text-sm uppercase tracking-widest font-medium hidden md:flex">
+                    <a href="#home" class="hover:text-blue-300 transition">Home</a>
+                    <a href="#about" class="hover:text-blue-300 transition">About</a>
+                    <a href="#experience" class="hover:text-blue-300 transition">Experience</a>
+                    <a href="#projects" class="hover:text-blue-300 transition">Projects</a>
+                    <a href="#contact" class="hover:text-blue-300 transition">Contact</a>
+                </div>
+                <button id="theme-toggle" aria-label="Toggle theme" class="theme-toggle rounded-full hover:bg-white/5 transition" title="Toggle light/dark">
+                    <i id="theme-icon" class="fa-solid fa-moon"></i>
+                </button>
             </div>
         </div>
     </nav>
@@ -38,7 +46,7 @@
             <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight">Ajit Yadav</h1>
             <p class="text-gray-400 max-w-2xl mx-auto text-lg mb-10 leading-relaxed">
                 Specializing in building scalable enterprise solutions with <span class="text-white font-medium">.NET Core, CQRS, and SQL Server</span>. 
-                1.6 years of experience delivering high-performance APIs and automated systems.
+                2 + years of experience delivering high-performance APIs and automated systems.
             </p>
             <div class="flex flex-wrap justify-center gap-4">
                 <a href="mailto:aj1221yadav@gmail.com?subject=Project%20Inquiry&body=Hi%20Ajit%2C%0A%0AI%27m%20reaching%20out%20regarding%20a%20project.%20Please%20share%20a%20good%20time%20to%20connect.%0A%0AThanks%2C" class="blue-gradient px-8 py-3 rounded-full font-bold hover:opacity-90 transition flex items-center">
@@ -64,7 +72,7 @@
                     </p>
                     <div class="grid grid-cols-2 gap-6">
                         <div class="glass p-4 rounded-xl">
-                            <span class="block text-2xl font-bold text-blue-500">1.6+</span>
+                            <span class="block text-2xl font-bold text-blue-500">2+</span>
                             <span class="text-gray-500 text-sm uppercase">Years Experience</span>
                         </div>
                         <div class="glass p-4 rounded-xl">
@@ -244,7 +252,7 @@
             <h2 class="text-blue-400 font-bold tracking-[0.3em] uppercase mb-4 text-sm">Professional .NET Developer</h2>
             <h1 class="text-6xl md:text-8xl font-black mb-6 tracking-tight">Ajit Yadav</h1>
             <p class="text-slate-400 max-w-2xl mx-auto text-lg mb-12">
-                Architecting high-performance <span class="text-white">Backend Systems</span> with CQRS and ASP.NET Core. 1.6 years of turning complex logic into scalable code.
+                Architecting high-performance <span class="text-white">Backend Systems</span> with CQRS and ASP.NET Core. 2+ years of turning complex logic into scalable code.
             </p>
             
             <div class="flex flex-wrap justify-center gap-6">
@@ -390,6 +398,35 @@
             <p class="text-gray-600 text-xs tracking-widest uppercase">Designed by Ajit Yadav &copy; 2025</p>
         </div>
     </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var toggle = document.getElementById('theme-toggle');
+            var icon = document.getElementById('theme-icon');
+            if (!toggle || !icon) return;
+            function setTheme(t) {
+                if (t === 'light') {
+                    document.documentElement.classList.add('light');
+                    icon.className = 'fa-solid fa-sun';
+                } else {
+                    document.documentElement.classList.remove('light');
+                    icon.className = 'fa-solid fa-moon';
+                }
+                try { localStorage.setItem('theme', t); } catch (e) {}
+            }
+            var saved = null;
+            try { saved = localStorage.getItem('theme'); } catch (e) { saved = null; }
+            if (saved) setTheme(saved);
+            else {
+                var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+                setTheme(prefersLight ? 'light' : 'dark');
+            }
+            toggle.addEventListener('click', function () {
+                var isLight = document.documentElement.classList.contains('light');
+                setTheme(isLight ? 'dark' : 'light');
+            });
+        });
+    </script>
 
 </body>
 </html>
